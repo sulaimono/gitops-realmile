@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: docker.io/slyytata/eks-web:264d86c9743b8dac2d2b55d8bee08fb23e0a80b2
+          image: docker.io/slyytata/eks-web:ae447bdc313b24f5b3b0ecd72a8c41a37b090110
           ports:
             - containerPort: 3000
           resources:
