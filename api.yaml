@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: docker.io/slyytata/eks-api:196457382764b1e588483d6003e3b4c62d13c640
+          image: docker.io/slyytata/eks-api:34bc6f1d232f136c1991161fd3958f80ba74a80f
           ports:
             - containerPort: 8000
           envFrom:
